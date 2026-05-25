@@ -1,0 +1,15 @@
+{
+  "admins": [
+    915106447
+  ],
+  "channels": [
+    {
+      "id": "@mychanneltiu",
+      "name": "TIU Slayd Zakaz",
+      "link": "https://t.me/mychanneltiu"
+    }
+  ],
+  "narx_per_savol": 500,
+  "pending_payments": {},
+  "user_states": {}
+}
